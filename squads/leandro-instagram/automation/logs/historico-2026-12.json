@@ -1,0 +1,29 @@
+{
+  "mes": "2026-12",
+  "dias": {
+    "2026-12-01": {
+      "data": "2026-12-01",
+      "geradoEm": "2026-12-01T12:21:40.246Z",
+      "publicacoes": {
+        "story": {
+          "label": "Story",
+          "status": "failure",
+          "concluiuEm": "2026-12-01T10:17:13Z",
+          "runId": 46624942891
+        },
+        "kling": {
+          "label": "Kling Reel",
+          "status": "failure",
+          "concluiuEm": "2026-12-01T10:19:38Z",
+          "runId": 46624961366
+        },
+        "carousel": {
+          "label": "Carrossel",
+          "status": "failure",
+          "concluiuEm": "2026-12-01T10:17:34Z",
+          "runId": 46624979028
+        }
+      }
+    }
+  }
+}
