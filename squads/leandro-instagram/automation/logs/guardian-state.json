@@ -1,6 +1,22 @@
 {
-  "falhas": {},
-  "ultimaVerificacao": "2026-12-05T08:33:16.257Z",
+  "falhas": {
+    "daily-generator": {
+      "data": "2026-12-05",
+      "count": 1,
+      "ultimaFalha": "2026-12-05T17:29:44.250Z"
+    },
+    "story-07h": {
+      "data": "2026-12-05",
+      "count": 1,
+      "ultimaFalha": "2026-12-05T17:29:45.416Z"
+    },
+    "kling-reel-20h": {
+      "data": "2026-12-05",
+      "count": 1,
+      "ultimaFalha": "2026-12-05T17:29:46.627Z"
+    }
+  },
+  "ultimaVerificacao": "2026-12-05T17:29:48.320Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
