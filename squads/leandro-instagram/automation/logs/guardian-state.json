@@ -1,12 +1,6 @@
 {
-  "falhas": {
-    "daily-generator": {
-      "data": "2026-12-07",
-      "count": 1,
-      "ultimaFalha": "2026-12-07T12:05:30.903Z"
-    }
-  },
-  "ultimaVerificacao": "2026-12-07T12:05:32.323Z",
+  "falhas": {},
+  "ultimaVerificacao": "2026-12-08T01:53:46.459Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
@@ -164,5 +158,6 @@
   "schedule_alerta_2026-12-05": "2026-12-04",
   "schedule_alerta_2026-12-06": "2026-12-05",
   "schedule_alerta_2026-12-07": "2026-12-06",
-  "schedule_alerta_2026-12-08": "2026-12-07"
+  "schedule_alerta_2026-12-08": "2026-12-07",
+  "schedule_alerta_2026-12-09": "2026-12-08"
 }
