@@ -1,14 +1,6 @@
 {
   "semanas": [
     {
-      "semana": "2026-06-08",
-      "seguidores": 3315,
-      "alcanceSemana": 0,
-      "impressoesSemana": 0,
-      "visitas": 0,
-      "ganhoSemana": -18
-    },
-    {
       "semana": "2026-06-15",
       "seguidores": 3314,
       "alcanceSemana": 0,
@@ -207,6 +199,14 @@
       "impressoesSemana": 0,
       "visitas": 0,
       "ganhoSemana": 0
+    },
+    {
+      "semana": "2026-12-08",
+      "seguidores": 3642,
+      "alcanceSemana": 0,
+      "impressoesSemana": 0,
+      "visitas": 0,
+      "ganhoSemana": -1
     }
   ]
 }
