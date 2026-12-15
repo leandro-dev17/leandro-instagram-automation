@@ -1,6 +1,6 @@
 {
   "falhas": {},
-  "ultimaVerificacao": "2026-12-14T06:34:01.539Z",
+  "ultimaVerificacao": "2026-12-15T02:39:17.199Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
@@ -165,5 +165,6 @@
   "schedule_alerta_2026-12-12": "2026-12-11",
   "schedule_alerta_2026-12-13": "2026-12-12",
   "schedule_alerta_2026-12-14": "2026-12-13",
-  "schedule_alerta_2026-12-15": "2026-12-14"
+  "schedule_alerta_2026-12-15": "2026-12-14",
+  "schedule_alerta_2026-12-16": "2026-12-15"
 }
