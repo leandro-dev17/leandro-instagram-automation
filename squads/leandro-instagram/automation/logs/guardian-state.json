@@ -1,32 +1,6 @@
 {
-  "falhas": {
-    "daily-generator": {
-      "data": "2026-12-17",
-      "count": 3,
-      "ultimaFalha": "2026-12-17T22:46:07.755Z"
-    },
-    "story-07h": {
-      "data": "2026-12-17",
-      "count": 3,
-      "ultimaFalha": "2026-12-17T22:46:09.328Z"
-    },
-    "kling-reel-20h": {
-      "data": "2026-12-17",
-      "count": 2,
-      "ultimaFalha": "2026-12-17T22:46:10.660Z"
-    },
-    "fiscal-hooks-kling": {
-      "data": "2026-12-17",
-      "count": 2,
-      "ultimaFalha": "2026-12-17T22:46:12.712Z"
-    },
-    "carousel-12h": {
-      "data": "2026-12-17",
-      "count": 1,
-      "ultimaFalha": "2026-12-17T22:46:11.658Z"
-    }
-  },
-  "ultimaVerificacao": "2026-12-17T22:46:12.713Z",
+  "falhas": {},
+  "ultimaVerificacao": "2026-12-18T01:50:13.059Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
@@ -194,5 +168,6 @@
   "schedule_alerta_2026-12-15": "2026-12-14",
   "schedule_alerta_2026-12-16": "2026-12-15",
   "schedule_alerta_2026-12-17": "2026-12-16",
-  "schedule_alerta_2026-12-18": "2026-12-17"
+  "schedule_alerta_2026-12-18": "2026-12-17",
+  "schedule_alerta_2026-12-19": "2026-12-18"
 }
