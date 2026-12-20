@@ -456,6 +456,30 @@
           "runId": 50421839123
         }
       }
+    },
+    "2026-12-20": {
+      "data": "2026-12-20",
+      "geradoEm": "2026-12-20T02:26:48.049Z",
+      "publicacoes": {
+        "carousel": {
+          "label": "Carrossel",
+          "status": "failure",
+          "concluiuEm": "2026-12-20T00:15:16Z",
+          "runId": 50558184479
+        },
+        "story": {
+          "label": "Story",
+          "status": "failure",
+          "concluiuEm": "2026-12-20T00:15:03Z",
+          "runId": 50558166759
+        },
+        "kling": {
+          "label": "Kling Reel",
+          "status": "failure",
+          "concluiuEm": "2026-12-20T00:15:10Z",
+          "runId": 50558176049
+        }
+      }
     }
   }
 }
