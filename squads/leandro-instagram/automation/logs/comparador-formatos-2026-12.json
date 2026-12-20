@@ -1,0 +1,49 @@
+{
+  "anoMes": "2026-12",
+  "geradoEm": "2026-12-20T03:16:19.675Z",
+  "mediaGeral": 11,
+  "medias": {
+    "carousel": {
+      "quantidade": 8,
+      "mediaLikes": 1,
+      "mediaComentarios": 0,
+      "mediaAlcance": 205,
+      "mediaSalvamentos": 1,
+      "mediaEngaj": 2
+    },
+    "kling": {
+      "quantidade": 7,
+      "mediaLikes": 12,
+      "mediaComentarios": 1,
+      "mediaAlcance": 382,
+      "mediaSalvamentos": 0,
+      "mediaEngaj": 13
+    },
+    "reel-receita": {
+      "quantidade": 3,
+      "mediaLikes": 1,
+      "mediaComentarios": 0,
+      "mediaAlcance": 303,
+      "mediaSalvamentos": 0,
+      "mediaEngaj": 1
+    },
+    "story": {
+      "quantidade": 10,
+      "mediaLikes": 26,
+      "mediaComentarios": 2,
+      "mediaAlcance": 794,
+      "mediaSalvamentos": 1,
+      "mediaEngaj": 29
+    }
+  },
+  "ranking": [
+    "story",
+    "kling",
+    "carousel",
+    "reel-receita"
+  ],
+  "alertas": [
+    "📋 Carrossel está 82% abaixo da média geral — revise conteúdo ou frequência",
+    "🍳 Reel Receita está 91% abaixo da média geral — revise conteúdo ou frequência"
+  ]
+}
