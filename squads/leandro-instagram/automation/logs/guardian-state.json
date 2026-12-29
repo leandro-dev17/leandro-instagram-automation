@@ -1,22 +1,6 @@
 {
-  "falhas": {
-    "daily-generator": {
-      "data": "2026-12-28",
-      "count": 1,
-      "ultimaFalha": "2026-12-28T17:00:26.984Z"
-    },
-    "story-07h": {
-      "data": "2026-12-28",
-      "count": 1,
-      "ultimaFalha": "2026-12-28T17:00:28.150Z"
-    },
-    "kling-reel-20h": {
-      "data": "2026-12-28",
-      "count": 1,
-      "ultimaFalha": "2026-12-28T17:00:29.473Z"
-    }
-  },
-  "ultimaVerificacao": "2026-12-28T17:00:30.647Z",
+  "falhas": {},
+  "ultimaVerificacao": "2026-12-29T00:52:10.162Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
@@ -195,5 +179,6 @@
   "schedule_alerta_2026-12-26": "2026-12-25",
   "schedule_alerta_2026-12-27": "2026-12-26",
   "schedule_alerta_2026-12-28": "2026-12-27",
-  "schedule_alerta_2026-12-29": "2026-12-28"
+  "schedule_alerta_2026-12-29": "2026-12-28",
+  "schedule_alerta_2026-12-30": "2026-12-29"
 }
