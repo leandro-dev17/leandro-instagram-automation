@@ -1,0 +1,29 @@
+{
+  "mes": "2027-01",
+  "dias": {
+    "2027-01-01": {
+      "data": "2027-01-01",
+      "geradoEm": "2027-01-01T04:06:22.559Z",
+      "publicacoes": {
+        "story": {
+          "label": "Story",
+          "status": "failure",
+          "concluiuEm": "2027-01-01T02:18:56Z",
+          "runId": 53074854182
+        },
+        "kling": {
+          "label": "Kling Reel",
+          "status": "failure",
+          "concluiuEm": "2027-01-01T02:19:03Z",
+          "runId": 53074865261
+        },
+        "carousel": {
+          "label": "Carrossel",
+          "status": "failure",
+          "concluiuEm": "2027-01-01T02:19:46Z",
+          "runId": 53074879195
+        }
+      }
+    }
+  }
+}
