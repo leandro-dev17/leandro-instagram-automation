@@ -1,6 +1,12 @@
 {
-  "falhas": {},
-  "ultimaVerificacao": "2027-01-01T03:54:28.422Z",
+  "falhas": {
+    "daily-generator": {
+      "data": "2027-01-01",
+      "count": 1,
+      "ultimaFalha": "2027-01-01T11:55:09.503Z"
+    }
+  },
+  "ultimaVerificacao": "2027-01-01T11:55:10.830Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
