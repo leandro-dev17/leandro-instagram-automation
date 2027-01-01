@@ -1,32 +1,6 @@
 {
-  "falhas": {
-    "daily-generator": {
-      "data": "2026-12-31",
-      "count": 3,
-      "ultimaFalha": "2026-12-31T23:29:11.937Z"
-    },
-    "story-07h": {
-      "data": "2026-12-31",
-      "count": 2,
-      "ultimaFalha": "2026-12-31T23:29:13.603Z"
-    },
-    "kling-reel-20h": {
-      "data": "2026-12-31",
-      "count": 2,
-      "ultimaFalha": "2026-12-31T23:29:14.572Z"
-    },
-    "carousel-12h": {
-      "data": "2026-12-31",
-      "count": 1,
-      "ultimaFalha": "2026-12-31T23:29:15.526Z"
-    },
-    "fiscal-hooks-kling": {
-      "data": "2026-12-31",
-      "count": 1,
-      "ultimaFalha": "2026-12-31T23:29:16.474Z"
-    }
-  },
-  "ultimaVerificacao": "2026-12-31T23:29:17.240Z",
+  "falhas": {},
+  "ultimaVerificacao": "2027-01-01T03:54:28.422Z",
   "schedule_alerta_2026-06-09": "2026-06-06",
   "schedule_alerta_2026-06-14": "2026-06-11",
   "schedule_alerta_2026-06-19": "2026-06-16",
@@ -208,5 +182,6 @@
   "schedule_alerta_2026-12-29": "2026-12-28",
   "schedule_alerta_2026-12-30": "2026-12-29",
   "schedule_alerta_2026-12-31": "2026-12-30",
-  "schedule_alerta_2027-01-01": "2026-12-31"
+  "schedule_alerta_2027-01-01": "2026-12-31",
+  "schedule_alerta_2027-01-02": "2027-01-01"
 }
